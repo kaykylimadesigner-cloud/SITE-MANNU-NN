@@ -1,0 +1,1 @@
+window.TL_IMGS=["assets/img/carreira/carreira-01.jpg", "assets/img/carreira/carreira-02.jpg", "assets/img/carreira/carreira-03.jpg", "assets/img/carreira/carreira-04.jpg", "assets/img/carreira/carreira-05.jpg", "assets/img/carreira/carreira-06.jpg", "assets/img/carreira/carreira-07.jpg", "assets/img/carreira/carreira-08.jpg", "assets/img/carreira/carreira-09.jpg"];
